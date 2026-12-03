@@ -1,0 +1,1426 @@
+/* =====================================================
+   ZETTA | style.css
+   Ordem: 1 Tipografia · 2 Paletas · 3 Base · 4 Botões ·
+          5 Header · 6 Hero/Ondas · 7 Parceiros ·
+          8 Competências · 9 Resultados · 10 Ecossistema ·
+          11 Sobre · 12 Rodapé · 13 Responsivo
+   ===================================================== */
+
+/* ==========
+    TIPOGRAFIA (escala Material Design 3)
+    Uso: font: var(--type-xxx); letter-spacing: var(--track-xxx);
+    Formato do font: peso tamanho/altura-de-linha família
+============= */
+:root {
+
+    /* Display: Poppins (Large) / Raleway (Medium, Small) */
+    --type-display-large: 50 57px/64px 'Poppins', sans-serif;
+    --track-display-large: -0.25px;
+
+    --type-display-medium: 400 45px/52px 'Raleway', sans-serif;
+    --track-display-medium: 0;
+
+    --type-display-small: 400 45px/50px 'Raleway', sans-serif;
+    --track-display-small: 40;
+
+    /* Headline: Raleway */
+    --type-headline-large: 400 36px/44px 'Raleway', sans-serif;
+    --track-headline-large: 0;
+
+    --type-headline-medium: 400 32px/40px 'Raleway', sans-serif;
+    --track-headline-medium: 0;
+
+    --type-headline-small: 400 24px/32px 'Raleway', sans-serif;
+    --track-headline-small: 0;
+
+    /* Title: Raleway */
+    --type-title-large: 400 24px/30px 'Raleway', sans-serif;
+    --track-title-large: 0;
+
+    --type-title-medium: 500 16px/24px 'Raleway', sans-serif;
+    --track-title-medium: 0.15px;
+
+    --type-title-small: 500 14px/20px 'Raleway', sans-serif;
+    --track-title-small: 0.1px;
+
+    /* Label: Raleway */
+    --type-label-large: 500 16px/24px 'Raleway', sans-serif;
+    --track-label-large: 0.1px;
+
+    --type-label-medium: 500 14px/20px 'Raleway', sans-serif;
+    --track-label-medium: 0.5px;
+
+    --type-label-small: 500 14px/20px 'Raleway', sans-serif;
+    --track-label-small: 0.5px;
+
+    /* Body: Raleway (mínimo 14px) */
+    --type-body-large: 400 16px/24px 'Raleway', sans-serif;
+    --track-body-large: 0.5px;
+
+    --type-body-medium: 400 14px/20px 'Raleway', sans-serif;
+    --track-body-medium: 0.25px;
+
+    --type-body-small: 400 14px/20px 'Raleway', sans-serif;
+    --track-body-small: 0.4px;
+}
+
+/* ==========
+    PALETAS
+============= */
+:root {
+
+    /* CORES PRINCIPAIS */
+    --azul-claro: #006199;
+    --azul-marinho: #212650;
+    --laranja: #EAA92E;
+    --roxo: #7A5A9E;
+    --azul-mediterraneo: #66A0CA;
+    --verde: #77A85D;
+
+    /* CORES NEUTRAS */
+    --branco: #FFFFFF;
+    --cinza: #F5F5F5;
+    --cinza-1: #BFBFBF;
+    --cinza-2: #999999;
+    --social-media: #818181;
+    --preto: #000000;
+
+    /* CORES COMPLEMENTARES */
+    --laranja-2: #D56E07;
+    --azul-fundo: #C1E0F6;
+    --azul-zb: #202D57;
+    --rosa: #FF3D8B;
+
+    /* LAYOUT */
+    --largura-max: 1200px;
+    --pad-x: clamp(20px, 5vw, 72px);
+
+    /* Container do header e do hero: 1440px de conteúdo, 64px de margem das bordas */
+    --container-max: 1440px;
+    --margem-pagina: 64px;
+
+    /* Tipografia dos componentes Material Web (Roboto exclusiva dos botões) */
+    --md-ref-typeface-brand: 'Roboto', sans-serif;
+    --md-ref-typeface-plain: 'Roboto', sans-serif;
+
+    --md-sys-typescale-label-large-font: 'Roboto', sans-serif;
+    --md-sys-typescale-label-large-size: 14px;
+    --md-sys-typescale-label-large-line-height: 20px;
+    --md-sys-typescale-label-large-weight: 500;
+    --md-sys-typescale-label-large-tracking: 0.1px;
+}
+
+/* ==========
+    BASE
+============= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--branco);
+    color: var(--azul-marinho);
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+/* ==========
+    BOTÕES (Material Web — única fonte Roboto do site)
+============= */
+md-outlined-button {
+    --md-outlined-button-label-text-font: 'Raleway', sans-serif;
+    --md-outlined-button-label-text-size: 14px;
+    --md-outlined-button-label-text-line-height: 20px;
+    --md-outlined-button-label-text-weight: 500;
+}
+
+md-filled-button svg[slot="icon"],
+md-outlined-button svg[slot="icon"] {
+    fill: currentColor;
+}
+
+md-filled-button svg[slot="icon"],
+md-text-button svg[slot="icon"] {
+    fill: currentColor;
+}
+
+/* Laranja (header) */
+.btn-laranja {
+    --md-filled-button-container-color: var(--laranja);
+    --md-filled-button-label-text-color: var(--preto);
+    --md-filled-button-hover-label-text-color: var(--preto);
+    --md-filled-button-focus-label-text-color: var(--preto);
+    --md-filled-button-pressed-label-text-color: var(--preto);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Azul marinho (hero, ecossistema) */
+.btn-azul {
+    --md-filled-button-container-color: var(--azul-marinho);
+    --md-filled-button-label-text-color: var(--branco);
+    --md-filled-button-hover-label-text-color: var(--branco);
+    --md-filled-button-focus-label-text-color: var(--branco);
+    --md-filled-button-pressed-label-text-color: var(--branco);
+    --md-filled-button-icon-color: var(--branco);
+    --md-filled-button-hover-icon-color: var(--branco);
+    --md-filled-button-focus-icon-color: var(--branco);
+    --md-filled-button-pressed-icon-color: var(--branco);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Text Button — Saiba mais */
+.btn-text {
+    --md-sys-color-primary: var(--azul-marinho);
+    --md-text-button-label-text-color: var(--azul-marinho);
+    --md-text-button-label-text-font: 'Raleway', sans-serif;
+}
+
+/* Branco (sobre fundo azul) */
+.btn-branco {
+    --md-filled-button-container-color: var(--branco);
+    --md-filled-button-label-text-color: var(--azul-marinho);
+    --md-filled-button-hover-label-text-color: var(--azul-marinho);
+    --md-filled-button-focus-label-text-color: var(--azul-marinho);
+    --md-filled-button-pressed-label-text-color: var(--azul-marinho);
+    --md-filled-button-icon-color: var(--azul-marinho);
+    --md-filled-button-hover-icon-color: var(--azul-marinho);
+    --md-filled-button-focus-icon-color: var(--azul-marinho);
+    --md-filled-button-pressed-icon-color: var(--azul-marinho);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Outlined */
+/* Botão Outlined — Material Design 3 */
+.btn-outlined {
+    --md-sys-color-primary: var(--azul-marinho);
+    --md-sys-color-outline: var(--azul-marinho);
+
+    --md-outlined-button-label-text-color: var(--azul-marinho);
+    --md-outlined-button-outline-color: var(--azul-marinho);
+    --md-outlined-button-outline-width: 1px;
+    --md-outlined-button-container-shape: 999px;
+
+    --md-outlined-button-hover-state-layer-color: var(--azul-marinho);
+    --md-outlined-button-hover-state-layer-opacity: 0.08;
+
+    --md-outlined-button-pressed-state-layer-color: var(--azul-marinho);
+    --md-outlined-button-pressed-state-layer-opacity: 0.12;
+
+    --md-outlined-button-label-text-font: 'Roboto', sans-serif;
+    --md-outlined-button-label-text-size: 14px;
+    --md-outlined-button-label-text-weight: 500;
+
+    cursor: pointer;
+}
+/* ==========
+    HEADER
+============= */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 24px 0;
+}
+
+.navbar-logo {
+    height: 40px;
+    width: auto;
+}
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-left: auto;
+    margin-right: 8px;
+    font: var(--type-label-large);
+    letter-spacing: var(--track-label-large);
+}
+
+.navbar-menu a:hover {
+    color: var(--azul-claro);
+}
+
+.link-com-icone {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Submenu "Quem Somos" */
+.tem-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    min-width: 195px;
+    padding: 8px 0;
+    background: var(--branco);
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(33, 38, 80, 0.15);
+}
+
+.tem-submenu:hover .submenu,
+.tem-submenu:focus-within .submenu {
+    display: block;
+}
+
+.submenu a {
+    display: block;
+    padding: 8px 14px;
+}
+
+/* ==========
+    HERO + ONDA
+============= */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 48px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 80px 0 72px;
+}
+
+/* H1 do Hero: Display Large (Poppins 57/64, -0.25) */
+.hero h1 {
+    max-width: 14em;
+    margin-bottom: 24px;
+    font: var(--type-display-large);
+    letter-spacing: var(--track-display-large);
+    color: var(--azul-marinho);
+}
+
+.hero p {
+    margin-bottom: 32px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-large);
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 370px;
+    margin-left: auto;
+}
+
+.onda {
+    display: block;
+    width: 100%;
+    height: clamp(10px, 9vw, 140px);
+    margin-bottom: -1px;
+}
+
+.onda path {
+    fill: var(--azul-claro);
+}
+
+.faixa-azul {
+    height: 56px;
+    background: var(--azul-claro);
+}
+
+/* ==========
+    PARCEIROS (scroll infinito)
+============= */
+.parceiros {
+    position: relative;
+    overflow: hidden;
+    padding: 32px 0;
+    background: var(--cinza);
+}
+
+/* Degradê nas bordas */
+.parceiros::before,
+.parceiros::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    z-index: 1;
+    width: 140px;
+    pointer-events: none;
+}
+
+.parceiros::before {
+    left: 0;
+    background: linear-gradient(90deg, var(--cinza-1), transparent);
+}
+
+.parceiros::after {
+    right: 0;
+    background: linear-gradient(270deg, var(--cinza-1), transparent);
+}
+
+.parceiros-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: scroll-parceiros 20s linear infinite;
+}
+
+.parceiros-track:hover {
+    animation-play-state: paused;
+}
+
+.parceiros-track img {
+    flex: none;
+    height: 36px;
+    width: auto;
+    margin-right: 180px;
+    /* margin (e não gap) para o -50% fechar o loop exato */
+}
+
+@keyframes scroll-parceiros {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .parceiros-track {
+        animation: none;
+    }
+}
+
+/* ==========
+    COMPETÊNCIAS
+============= */
+.competencias {
+    padding: 64px var(--pad-x) 80px;
+    background: var(--azul-claro);
+    color: var(--branco);
+}
+
+.competencias h2 {
+    text-align: center;
+    font: var(--type-display-small);
+    letter-spacing: var(--track-display-small);
+}
+
+.competencias h2 span {
+    display: block;
+    font: var(--type-headline-large);
+    letter-spacing: var(--track-headline-large);
+}
+
+.competencias-intro {
+    max-width: var(--largura-max);
+    margin: 48px auto 56px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-large);
+}
+
+.competencias-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.competencias-grid article {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+    width: min(100%, 520px);
+}
+
+/* Zigue-zague: itens pares vão para a direita */
+.competencias-grid article:nth-child(even) {
+    align-self: flex-end;
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.icone-competencia {
+    flex: none;
+    width: 70px;
+    height: 70px;
+}
+
+.competencia-texto h3 {
+    margin-bottom: 12px;
+    font: var(--type-headline-small);
+    letter-spacing: var(--track-headline-small);
+}
+
+.competencia-texto p {
+    margin-bottom: 12px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-large);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.competencias-grid article:nth-child(even) .tags {
+    justify-content: flex-end;
+}
+
+.tag {
+    padding: 2px 10px;
+    border: 1px solid var(--branco);
+    border-radius: 8px;
+    font: var(--type-label-medium);
+    letter-spacing: var(--track-label-medium);
+}
+
+.competencias-cta {
+    margin-top: 64px;
+    text-align: center;
+}
+
+/* ==========
+    RESULTADOS
+============= */
+.resultados {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding: 160px var(--pad-x);
+    background: var(--cinza);
+}
+
+/* Card de cada métrica (ícone + número + descrição) */
+.card-expertise {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    text-align: center;
+}
+
+.card-expertise .material-symbols-outlined {
+    font-size: 32px;
+    color: var(--azul-marinho);
+}
+
+/* Métrica: Poppins SemiBold 64px */
+.card-expertise h2 {
+    font: 600 64px/72px 'Poppins', sans-serif;
+    letter-spacing: 0;
+}
+
+/* Descrição: 24px (Headline Small) */
+.card-expertise p {
+    font: var(--type-headline-small);
+    letter-spacing: var(--track-headline-small);
+}
+
+/* ==========
+    ECOSSISTEMA
+============= */
+.ecossistema {
+    padding: 64px var(--pad-x);
+}
+
+.ecossistema>h2 {
+    text-align: center;
+    font: var(--type-display-small);
+    letter-spacing: var(--track-display-small);
+}
+
+.ecossistema-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 48px;
+    max-width: var(--largura-max);
+    margin: 48px auto 0;
+}
+
+.ecossistema-texto h3 {
+    margin-bottom: 24px;
+    font: var(--type-title-large);
+    letter-spacing: var(--track-title-large);
+}
+
+.ecossistema-texto p {
+    max-width: 30em;
+    margin-bottom: 32px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-medium);
+}
+
+.ecossistema-imagem img {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+/* ==========
+    SOBRE
+============= */
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 480px;
+}
+
+.sobre-imagem {
+    background: var(--verde);
+    /* trocar por foto institucional quando tiver */
+}
+
+.sobre-conteudo {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 32px;
+    background: var(--laranja);
+}
+
+/* Retângulos decorativos atrás do card */
+.sobre-conteudo::before,
+.sobre-conteudo::after {
+    content: '';
+    position: absolute;
+    border-radius: 8px;
+    pointer-events: none;
+}
+
+.sobre-conteudo::before {
+    left: 31%;
+    top: 195px;
+    width: 111px;
+    height: 193px;
+    background: var(--azul-mediterraneo);
+}
+
+.sobre-conteudo::after {
+    right: 31%;
+    top: 259px;
+    width: 119px;
+    height: 181px;
+    background: var(--azul-marinho);
+}
+
+.sobre-titulo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sobre-titulo h2 {
+    font: var(--type-headline-large);
+    letter-spacing: var(--track-headline-large);
+}
+
+.sobre-titulo img {
+    height: 36px;
+    width: auto;
+}
+
+.sobre-card {
+    position: relative;
+    z-index: 1;
+    max-width: 360px;
+    margin-top: 40px;
+    padding: 32px;
+    background: var(--branco);
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(33, 38, 80, 0.15);
+}
+
+.sobre-card h3 {
+    margin-bottom: 12px;
+    font: var(--type-title-medium);
+    letter-spacing: var(--track-title-medium);
+}
+
+.sobre-card p {
+    margin-bottom: 12px;
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+
+.sobre-card md-text-button.btn-text {
+    display: flex;
+    width: fit-content;
+    margin: 14px auto 0;
+    /* Cor principal da Zetta */
+    --md-sys-color-primary: var(--azul-marinho);
+
+    /* Texto */
+    --md-text-button-label-text-color: var(--azul-marinho);
+    --md-text-button-hover-label-text-color: var(--azul-marinho);
+    --md-text-button-focus-label-text-color: var(--azul-marinho);
+    --md-text-button-pressed-label-text-color: var(--azul-marinho);
+
+    /* Ícone */
+    --md-text-button-icon-color: var(--azul-marinho);
+    --md-text-button-hover-icon-color: var(--azul-marinho);
+    --md-text-button-focus-icon-color: var(--azul-marinho);
+    --md-text-button-pressed-icon-color: var(--azul-marinho);
+
+    /* Tipografia */
+    --md-text-button-label-text-font: 'Roboto', sans-serif;
+}
+
+/* ==========
+    RODAPÉ
+============= */
+.onda-rodape {
+    display: block;
+    width: 100%;
+    height: clamp(40px, 7vw, 100px);
+    margin-bottom: -1px;
+}
+
+.onda-rodape path {
+    fill: var(--azul-marinho);
+}
+
+footer {
+    padding: 32px var(--pad-x) 32px;
+    background: var(--azul-marinho);
+    color: var(--branco);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 200px 300px 1fr;
+    gap: 48px;
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    margin-bottom: 4px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-label-medium);
+    opacity: 0.6;
+}
+
+.footer-links a {
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-medium);
+}
+
+.footer-links a:hover {
+    color: var(--laranja);
+}
+
+.redes {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 999px;
+}
+
+.redes img {
+    width: 28px;
+    height: 28px;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 40px 0;
+}
+
+.footer-marcas {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-logo-zetta {
+    height: 40px;
+    width: auto;
+}
+
+.footer-logo-ufla {
+    padding: 16px px;
+    background: var(--azul-marinho);
+    border-radius: 18px 0 18px 0;
+}
+
+.footer-logo-ufla img {
+    height: 70px;
+    width: auto;
+}
+
+.footer-legal {
+    text-align: right;
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+.footer-legal p+p {
+    margin-top: 12px;
+}
+
+.footer-legal span {
+    margin: 0 8px;
+}
+
+.footer-legal a:hover {
+    color: var(--laranja);
+}
+
+/* =====================================================
+   PÁGINA SOBRE A ZETTA (sobre.html)
+   ===================================================== */
+
+/* Cabeçalho com fundo azul claro e onda invertida */
+.header-sobre {
+    background-color: var(--azul-claro);
+    color: var(--branco);
+}
+
+.header-sobre .navbar-logo {
+    filter: brightness(0) invert(1);
+}
+
+.header-sobre .navbar-menu a:hover {
+    color: var(--laranja);
+}
+
+.header-sobre .submenu {
+    color: var(--azul-marinho);
+}
+
+.onda-header-sobre {
+    display: block;
+    width: 100%;
+    height: clamp(28px, 4.5vw, 64px);
+    margin-bottom: -1px;
+}
+
+.onda-header-sobre path {
+    fill: var(--branco);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 8px 0 20px;
+    font: var(--type-body-small);
+    color: var(--cinza-3);
+}
+
+.breadcrumb a:hover {
+    color: var(--azul-claro);
+}
+
+/* Hero dividido (Foto + Bloco azul escuro) */
+.sobre-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 430px;
+}
+
+.sobre-hero-imagem {
+    background-color: #4a463f;
+    overflow: hidden;
+}
+
+.sobre-hero-imagem img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.sobre-hero-conteudo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 56px clamp(32px, 6vw, 96px);
+    background: linear-gradient(180deg, #1b2852 0%, var(--azul-claro) 100%);
+    color: var(--branco);
+}
+
+.sobre-hero-eyebrow {
+    margin-bottom: 8px;
+    font: var(--type-title-large);
+    opacity: 0.9;
+}
+
+.sobre-hero-conteudo h1 {
+    margin-bottom: 28px;
+    font: 600 57px/52px 'Poppins', sans-serif;
+}
+
+.sobre-hero-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font: var(--type-body-large);
+}
+
+.sobre-hero-lista li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sobre-hero-lista .material-symbols-outlined {
+    font-size: 20px;
+    opacity: 0.9;
+}
+
+/* Manifesto centralizado */
+.sobre-manifesto {
+    padding: 56px var(--pad-x);
+    background: var(--branco);
+    text-align: center;
+}
+
+.sobre-manifesto p {
+    max-width: 1114px;
+    margin: 0 auto;
+    font: 600 24px/28px 'Raleway', sans-serif;
+    color: var(--azul-marinho);
+}
+
+/* História, Por que Zetta e Pilares */
+.historia {
+    padding: 72px var(--pad-x) 88px;
+    background: var(--cinza);
+}
+
+.historia-container {
+    max-width: 1312px;
+    margin: 0 auto;
+}
+
+.historia h2 {
+    margin-bottom: 48px;
+    text-align: center;
+    font: var(--type-display-medium);
+    letter-spacing: var(--track-headline-large);
+}
+
+.historia-destaque {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 32px;
+}
+
+.historia-foto {
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--azul-mediterraneo);
+    min-height: 240px;
+}
+
+.historia-foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.historia-destaque-texto p+p,
+.historia-texto-corrido p+p {
+    margin-top: 18px;
+}
+
+.historia p {
+    font: var(--type-body-large);
+    line-height: 1.65;
+}
+
+
+.cor-laranja {
+    color: var(--laranja);
+}
+
+.cor-roxo {
+    color: var(--roxo);
+}
+
+.cor-azul {
+    color: var(--azul-claro);
+}
+
+.cor-verde {
+    color: var(--verde);
+}
+
+/* Por que Zetta */
+.porque-zetta {
+    margin-top: 48px;
+}
+
+.porque-zetta h3,
+.pilares h3 {
+    margin-bottom: 16px;
+    font: var(--type-headline-medium);
+    letter-spacing: var(--track-headline-small);
+}
+
+.porque-zetta p+p {
+    margin-top: 14px;
+}
+
+/* Nossos pilares */
+.pilares {
+    margin-top: 56px;
+}
+
+.pilares-intro {
+    margin-bottom: 48px;
+}
+
+.pilares-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 906px;
+    margin: 0 auto;
+}
+
+.pilar-item {
+    display: flex;
+    align-items: top;
+    gap: 36px;
+}
+
+.pilar-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+.pilar-badge {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 200px;
+    height: 200px;
+    background: var(--branco);
+    box-shadow: 0 2px 10px rgba(33, 38, 80, 0.06);
+}
+
+
+/* ==========
+    ECOSSISTEMA
+============= */
+.eco-sobre {
+    padding: 64px var(--margem-pagina) 80px;
+}
+
+.eco-sobre h2 {
+    text-align: center;
+    font: var(--type-display-small);
+    letter-spacing: var(--track-display-small);
+}
+
+.eco-sobre-intro {
+    max-width: 36em;
+    margin: 40px auto 56px;
+    text-align: center;
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+/* Container proporcional para manter pontos, linhas e quadros sempre alinhados */
+.eco-sobre-diagrama {
+    position: relative;
+    width: 100%;
+    max-width: 1600px;
+    aspect-ratio: 1120 / 680;
+    margin-inline: auto;
+}
+
+.eco-imagem {
+    position: absolute;
+    left: 50%;
+    top: 45.6%;
+    width: 36.6%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+/* SVG com linhas formadas por pontos */
+.eco-linhas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.eco-linhas polyline {
+    fill: none;
+    stroke: var(--azul-marinho);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1 5;
+}
+
+.eco-linhas circle {
+    fill: var(--azul-marinho);
+}
+
+/* Quadros de tópicos posicionados ao redor do diagrama */
+.eco-bloco {
+    position: absolute;
+    z-index: 3;
+    font: var(--type-label-medium);
+    letter-spacing: var(--track-label-medium);
+}
+
+.eco-bloco-titulo {
+    display: none;
+}
+
+.eco-bloco ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.eco-bloco li {
+    position: relative;
+    padding-left: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.eco-bloco li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--azul-marinho);
+}
+
+/* Posicionamento radial dos 6 quadros */
+.eco-bloco--desafio {
+    left: 75%;
+    top: 10.5%;
+}
+
+.eco-bloco--entender {
+    left: 80.3%;
+    top: 36.5%;
+}
+
+.eco-bloco--conectar {
+    left: 80.5%;
+    top: 63.5%;
+}
+
+.eco-bloco--estruturar {
+    left: 60.8%;
+    top: 79%;
+}
+
+.eco-bloco--desenvolver {
+    left:11%;
+    top: 62%;
+}
+
+.eco-bloco--solucoes {
+    left: 10.5%;
+    top: 29%;
+}
+
+/* Responsivo do diagrama */
+@media (max-width: 900px) {
+    .eco-sobre-diagrama {
+        position: static;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+        aspect-ratio: auto;
+    }
+
+    .eco-imagem {
+        position: static;
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto 16px;
+        transform: none;
+    }
+
+    .eco-linhas {
+        display: none;
+    }
+
+    .eco-bloco {
+        position: static;
+        padding: 16px;
+        background: var(--cinza);
+        border-radius: 8px;
+    }
+
+    .eco-bloco-titulo {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 700;
+        color: var(--azul-claro);
+    }
+}
+
+@media (max-width: 540px) {
+    .eco-sobre-diagrama {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Nossa visão e Nossa missão */
+.visao-missao {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    background: var(--branco);
+}
+
+.visao-missao-blocos {
+    display: flex;
+    flex-direction: column;
+}
+
+.bloco-visao,
+.bloco-missao {
+    padding: 56px clamp(32px, 6vw, 88px);    
+}
+
+.bloco-visao {
+    background: var(--azul-mediterraneo);
+    color: var(--preto);
+    border-radius: 0 16px 0 0;
+}
+
+.bloco-missao {
+    background: var(--roxo);
+    color: var(--branco);
+    border-radius: 0 0 16px 0;
+}
+
+.bloco-visao h3,
+.bloco-missao h3 {
+    margin-bottom: px;
+    font: 600 57px/64px 'Raleway', sans-serif;
+}
+
+.bloco-visao-corpo,
+.bloco-missao-corpo {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 690px;
+    margin-inline: auto;
+}
+
+.material-symbols-outlined.icone-asterisco {
+    flex: none;
+    font-size: 60px;
+    opacity: 0.4;
+    margin-top: 2px;
+}
+
+.bloco-visao p,
+.bloco-missao p {
+    font: var(--type-body-large);
+    line-height: 1.6;
+    font: 400 22px/28px 'Raleway', sans-serif;
+}
+
+.visao-missao-marca {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 64px 32px 72px;
+}
+
+.simbolo-sombra {
+    width: 104px;
+    height: 14px;
+    margin-top: 14px;
+    background: radial-gradient(ellipse at center, rgba(33, 38, 80, 0.28) 0%, transparent 72%);
+}
+
+/* Responsivo da página Sobre */
+@media (max-width: 900px) {
+
+    .sobre-hero,
+    .historia-destaque,
+    .visao-missao {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-hero-imagem {
+        min-height: 260px;
+    }
+
+    .pilar-item,
+    .pilar-item:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+
+    .bloco-visao-corpo,
+    .bloco-missao-corpo {
+        margin-left: 0;
+    }
+}
+
+/* ==========
+    RESPONSIVO
+============= */
+@media (max-width: 900px) {
+
+    :root {
+        --margem-pagina: 20px;
+    }
+
+    /* Display Large (57px) é grande demais para celular */
+    .hero h1 {
+        font: var(--type-display-small);
+        letter-spacing: var(--track-display-small);
+    }
+
+    .competencias h2,
+    .ecossistema>h2 {
+        font: var(--type-headline-large);
+        letter-spacing: var(--track-headline-large);
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .navbar-menu {
+        order: 3;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .hero,
+    .ecossistema-content,
+    .sobre {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        margin: 0 auto;
+    }
+
+    .competencias-grid article,
+    .competencias-grid article:nth-child(even) {
+        align-self: stretch;
+        flex-direction: row;
+        width: 100%;
+        text-align: left;
+    }
+
+    .competencias-grid article:nth-child(even) .tags {
+        justify-content: flex-start;
+    }
+
+    .resultados {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Métrica menor no celular para caber em 2 colunas */
+    .card-expertise h2 {
+        font-size: 45px;
+        line-height: 52px;
+    }
+
+    .card-expertise p {
+        font: var(--type-title-large);
+        letter-spacing: var(--track-title-large);
+    }
+
+    .sobre-imagem {
+        min-height: 200px;
+    }
+
+    .sobre-conteudo::before,
+    .sobre-conteudo::after {
+        display: none;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-marcas {
+        justify-content: center;
+    }
+
+    .footer-legal {
+        text-align: center;
+    }
+}
