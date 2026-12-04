@@ -1102,3 +1102,13 @@
         text-align: center;
     }
 }
+
+/* TABLETS */
+@media (max-width: 900px) {
+    /* Ajustes para telas intermediárias */
+}
+
+/* CELULARES */
+@media (max-width: 600px) {
+    /* Ajustes para celulares */
+}
