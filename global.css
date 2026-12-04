@@ -1,0 +1,435 @@
+/* =====================================================
+   ZETTA | global.css
+   Ordem: 1 Tipografia · 2 Paletas · 3 Base · 4 Botões ·
+          5 Header · 6 Hero/Ondas · 7 Parceiros ·
+          8 Competências · 9 Resultados · 10 Ecossistema ·
+          11 Sobre · 12 Rodapé · 13 Responsivo
+   ===================================================== */
+
+/* ==========
+    TIPOGRAFIA (escala Material Design 3)
+    Uso: font: var(--type-xxx); letter-spacing: var(--track-xxx);
+    Formato do font: peso tamanho/altura-de-linha família
+============= */
+:root {
+
+    /* Display: Poppins (Large) / Raleway (Medium, Small) */
+    --type-display-large: 50 57px/64px 'Poppins', sans-serif;
+    --track-display-large: -0.25px;
+
+    --type-display-medium: 400 45px/52px 'Raleway', sans-serif;
+    --track-display-medium: 0;
+
+    --type-display-small: 400 45px/50px 'Raleway', sans-serif;
+    --track-display-small: 40;
+
+    /* Headline: Raleway */
+    --type-headline-large: 400 36px/44px 'Raleway', sans-serif;
+    --track-headline-large: 0;
+
+    --type-headline-medium: 400 32px/40px 'Raleway', sans-serif;
+    --track-headline-medium: 0;
+
+    --type-headline-small: 400 24px/32px 'Raleway', sans-serif;
+    --track-headline-small: 0;
+
+    /* Title: Raleway */
+    --type-title-large: 400 24px/30px 'Raleway', sans-serif;
+    --track-title-large: 0;
+
+    --type-title-medium: 500 16px/24px 'Raleway', sans-serif;
+    --track-title-medium: 0.15px;
+
+    --type-title-small: 500 14px/20px 'Raleway', sans-serif;
+    --track-title-small: 0.1px;
+
+    /* Label: Raleway */
+    --type-label-large: 500 16px/24px 'Raleway', sans-serif;
+    --track-label-large: 0.1px;
+
+    --type-label-medium: 500 14px/20px 'Raleway', sans-serif;
+    --track-label-medium: 0.5px;
+
+    --type-label-small: 500 14px/20px 'Raleway', sans-serif;
+    --track-label-small: 0.5px;
+
+    /* Body: Raleway (mínimo 14px) */
+    --type-body-large: 400 16px/24px 'Raleway', sans-serif;
+    --track-body-large: 0.5px;
+
+    --type-body-medium: 400 14px/20px 'Raleway', sans-serif;
+    --track-body-medium: 0.25px;
+
+    --type-body-small: 400 14px/20px 'Raleway', sans-serif;
+    --track-body-small: 0.4px;
+}
+
+/* ==========
+    PALETAS
+============= */
+:root {
+
+    /* CORES PRINCIPAIS */
+    --azul-claro: #006199;
+    --azul-marinho: #212650;
+    --laranja: #EAA92E;
+    --roxo: #7A5A9E;
+    --azul-mediterraneo: #66A0CA;
+    --verde: #77A85D;
+
+    /* CORES NEUTRAS */
+    --branco: #FFFFFF;
+    --cinza: #F5F5F5;
+    --cinza-1: #BFBFBF;
+    --cinza-2: #999999;
+    --social-media: #818181;
+    --preto: #000000;
+
+    /* CORES COMPLEMENTARES */
+    --laranja-2: #D56E07;
+    --azul-fundo: #C1E0F6;
+    --azul-zb: #202D57;
+    --rosa: #FF3D8B;
+
+    /* LAYOUT */
+    --largura-max: 1200px;
+    --pad-x: clamp(20px, 5vw, 72px);
+
+    /* Container do header e do hero: 1440px de conteúdo, 64px de margem das bordas */
+    --container-max: 1440px;
+    --margem-pagina: 64px;
+
+    /* Tipografia dos componentes Material Web (Roboto exclusiva dos botões) */
+    --md-ref-typeface-brand: 'Roboto', sans-serif;
+    --md-ref-typeface-plain: 'Roboto', sans-serif;
+
+    --md-sys-typescale-label-large-font: 'Roboto', sans-serif;
+    --md-sys-typescale-label-large-size: 14px;
+    --md-sys-typescale-label-large-line-height: 20px;
+    --md-sys-typescale-label-large-weight: 500;
+    --md-sys-typescale-label-large-tracking: 0.1px;
+}
+
+/* ==========
+    BASE
+============= */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: var(--branco);
+    color: var(--azul-marinho);
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+/* ==========
+    BOTÕES (Material Web — única fonte Roboto do site)
+============= */
+md-outlined-button {
+    --md-outlined-button-label-text-font: 'Raleway', sans-serif;
+    --md-outlined-button-label-text-size: 14px;
+    --md-outlined-button-label-text-line-height: 20px;
+    --md-outlined-button-label-text-weight: 500;
+}
+
+md-filled-button svg[slot="icon"],
+md-outlined-button svg[slot="icon"] {
+    fill: currentColor;
+}
+
+md-filled-button svg[slot="icon"],
+md-text-button svg[slot="icon"] {
+    fill: currentColor;
+}
+
+/* Laranja (header) */
+.btn-laranja {
+    --md-filled-button-container-color: var(--laranja);
+    --md-filled-button-label-text-color: var(--preto);
+    --md-filled-button-hover-label-text-color: var(--preto);
+    --md-filled-button-focus-label-text-color: var(--preto);
+    --md-filled-button-pressed-label-text-color: var(--preto);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Azul marinho (hero, ecossistema) */
+.btn-azul {
+    --md-filled-button-container-color: var(--azul-marinho);
+    --md-filled-button-label-text-color: var(--branco);
+    --md-filled-button-hover-label-text-color: var(--branco);
+    --md-filled-button-focus-label-text-color: var(--branco);
+    --md-filled-button-pressed-label-text-color: var(--branco);
+    --md-filled-button-icon-color: var(--branco);
+    --md-filled-button-hover-icon-color: var(--branco);
+    --md-filled-button-focus-icon-color: var(--branco);
+    --md-filled-button-pressed-icon-color: var(--branco);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Text Button — Saiba mais */
+.btn-text {
+    --md-sys-color-primary: var(--azul-marinho);
+    --md-text-button-label-text-color: var(--azul-marinho);
+    --md-text-button-label-text-font: 'Raleway', sans-serif;
+}
+
+/* Branco (sobre fundo azul) */
+.btn-branco {
+    --md-filled-button-container-color: var(--branco);
+    --md-filled-button-label-text-color: var(--azul-marinho);
+    --md-filled-button-hover-label-text-color: var(--azul-marinho);
+    --md-filled-button-focus-label-text-color: var(--azul-marinho);
+    --md-filled-button-pressed-label-text-color: var(--azul-marinho);
+    --md-filled-button-icon-color: var(--azul-marinho);
+    --md-filled-button-hover-icon-color: var(--azul-marinho);
+    --md-filled-button-focus-icon-color: var(--azul-marinho);
+    --md-filled-button-pressed-icon-color: var(--azul-marinho);
+    --md-filled-button-container-shape: 999px;
+}
+
+/* Outlined */
+/* Botão Outlined — Material Design 3 */
+.btn-outlined {
+    --md-sys-color-primary: var(--azul-marinho);
+    --md-sys-color-outline: var(--azul-marinho);
+
+    --md-outlined-button-label-text-color: var(--azul-marinho);
+    --md-outlined-button-outline-color: var(--azul-marinho);
+    --md-outlined-button-outline-width: 1px;
+    --md-outlined-button-container-shape: 999px;
+
+    --md-outlined-button-hover-state-layer-color: var(--azul-marinho);
+    --md-outlined-button-hover-state-layer-opacity: 0.08;
+
+    --md-outlined-button-pressed-state-layer-color: var(--azul-marinho);
+    --md-outlined-button-pressed-state-layer-opacity: 0.12;
+
+    --md-outlined-button-label-text-font: 'Roboto', sans-serif;
+    --md-outlined-button-label-text-size: 14px;
+    --md-outlined-button-label-text-weight: 500;
+
+    cursor: pointer;
+}
+
+/* Cabeçalho com fundo azul claro e onda invertida */
+.header-interno {
+    background-color: var(--azul-claro);
+    color: var(--branco);
+}
+
+.header-interno .navbar-logo {
+    filter: brightness(0) invert(1);
+}
+
+.header-interno .navbar-menu a:hover {
+    color: var(--laranja);
+}
+
+.header-interno .submenu {
+    color: var(--azul-marinho);
+}
+
+.onda-header-interno {
+    display: block;
+    width: 100%;
+    height: clamp(28px, 4.5vw, 64px);
+    margin-bottom: -1px;
+}
+
+.onda-header-interno path {
+    fill: var(--branco);
+}
+
+/* Submenu "Quem Somos" */
+.tem-submenu {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 10;
+    min-width: 195px;
+    padding: 8px 0;
+    background: var(--branco);
+    border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(33, 38, 80, 0.15);
+}
+
+.tem-submenu:hover .submenu,
+.tem-submenu:focus-within .submenu {
+    display: block;
+}
+
+.submenu a {
+    display: block;
+    padding: 8px 14px;
+}
+
+/* ==========
+    RODAPÉ
+============= */
+.onda-rodape {
+    display: block;
+    width: 100%;
+    height: clamp(40px, 7vw, 100px);
+    margin-bottom: -1px;
+}
+
+.onda-rodape path {
+    fill: var(--azul-marinho);
+}
+
+footer {
+    padding: 32px var(--pad-x) 32px;
+    background: var(--azul-marinho);
+    color: var(--branco);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 200px 300px 1fr;
+    gap: 48px;
+    width: 100%;
+    max-width: var(--container-max);
+    margin-inline: auto;
+}
+
+.footer-links,
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.footer-links h3,
+.footer-social h3 {
+    margin-bottom: 4px;
+    font: var(--type-body-large);
+    letter-spacing: var(--track-label-medium);
+    opacity: 0.6;
+}
+
+.footer-links a {
+    font: var(--type-body-large);
+    letter-spacing: var(--track-body-medium);
+}
+
+.footer-links a:hover {
+    color: var(--laranja);
+}
+
+.redes {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.15);
+    border-radius: 999px;
+}
+
+.redes img {
+    width: 28px;
+    height: 28px;
+}
+
+.footer-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 40px 0;
+}
+
+.footer-marcas {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.footer-logo-zetta {
+    height: 40px;
+    width: auto;
+}
+
+.footer-logo-ufla {
+    padding: 16px px;
+    background: var(--azul-marinho);
+    border-radius: 18px 0 18px 0;
+}
+
+.footer-logo-ufla img {
+    height: 70px;
+    width: auto;
+}
+
+.footer-legal {
+    text-align: right;
+    font: var(--type-body-medium);
+    letter-spacing: var(--track-body-medium);
+}
+
+.footer-legal p+p {
+    margin-top: 12px;
+}
+
+.footer-legal span {
+    margin: 0 8px;
+}
+
+.footer-legal a:hover {
+    color: var(--laranja);
+}
+
+/* Breadcrumb */
+.breadcrumb {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 8px 0 20px;
+    font: var(--type-body-small);
+    color: var(--cinza-3);
+}
+
+.breadcrumb a:hover {
+    color: var(--azul-claro);
+}
