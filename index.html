@@ -12,6 +12,142 @@
     <link rel="stylesheet" href="global.css">
     <link rel="stylesheet" href="home.css">
 
+    <style>
+        @media (max-width: 768px) {
+            .navbar {
+                height: auto;
+                padding: 1rem;
+                flex-wrap: wrap;
+                gap: 1rem;
+            }
+
+            .navbar-menu {
+                order: 3;
+                width: 100%;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: .75rem 1rem;
+                margin: 0;
+                padding: 0;
+            }
+
+            .navbar > md-filled-button {
+                margin-left: auto;
+            }
+
+            .submenu {
+                z-index: 5;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 3rem 1.25rem 2rem;
+                flex-direction: column;
+                text-align: center;
+                gap: 2rem;
+            }
+
+            .hero-content,
+            .hero-image {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .hero-image img,
+            .ecossistema-imagem img {
+                max-width: 100%;
+                height: auto;
+            }
+
+            .competencias,
+            .resultados,
+            .ecossistema,
+            .sobre {
+                padding-left: 1.25rem;
+                padding-right: 1.25rem;
+            }
+
+            .competencias-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 1rem;
+            }
+
+            .resultados {
+                display: grid;
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 1rem;
+            }
+
+            .ecossistema-content {
+                flex-direction: column;
+                gap: 2rem;
+            }
+
+            .ecossistema-texto,
+            .ecossistema-imagem {
+                width: 100%;
+            }
+
+            .sobre {
+                flex-direction: column;
+            }
+
+            .sobre-imagem,
+            .sobre-conteudo {
+                width: 100%;
+            }
+
+            .footer-content {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+                gap: 2rem 1rem;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .navbar {
+                justify-content: space-between;
+            }
+
+            .navbar-logo {
+                max-width: 130px;
+                height: auto;
+            }
+
+            .navbar-menu {
+                align-items: center;
+                font-size: .9rem;
+            }
+
+            .hero h1 {
+                font-size: clamp(2rem, 9vw, 2.75rem);
+            }
+
+            .competencias-grid,
+            .resultados,
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .competencias-grid article {
+                min-width: 0;
+            }
+
+            .sobre-titulo {
+                flex-wrap: wrap;
+            }
+
+            .footer-social .redes {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
