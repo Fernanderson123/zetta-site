@@ -207,7 +207,7 @@
 
 .competencia-texto h3 {
     margin-bottom: 12px;
-    font: var(--type-headline-small);
+    font: var(--type-headline-medium);
     letter-spacing: var(--track-headline-small);
 }
 
