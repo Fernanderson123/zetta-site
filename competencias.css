@@ -14,3 +14,97 @@
     color: var(--azul-claro);
 }
 
+.a-agencia-zetta-container {
+    width: min(100% - 2 * var(--margem-pagina), var(--container-max));
+    margin-inline: auto;
+    padding: 40px var(--pad-x);
+    text-align: center;
+    font: 600 24px/28px 'Raleway', sans-serif;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 56px;
+    width: min(100% - 48px, 1120px);
+    margin: 28px auto 60px;
+}
+
+.cards>div {
+    display: flex;
+    align-items: stretch;
+    min-height: 170px;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #08699f;
+}
+
+.cards>div>img:first-child {
+    display: block;
+    flex: 0 0 33.5%;
+    width: 33.5%;
+    min-height: 170px;
+    object-fit: cover;
+}
+
+.cards>div>div[class^="list-item"] {
+    position: relative;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    min-width: 0;
+    padding: 24px;
+    color: #fff;
+    background: #08699f;
+}
+
+.cards .state-layer {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    width: 100%;
+}
+
+.cards .leading-element {
+    flex: 0 0 auto;
+}
+
+.cards .content {
+    min-width: 0;
+}
+
+.cards .headline {
+    margin: 0 0 21px;
+    color: #fff;
+    font-size: 24px;
+    line-height: 1.35;
+}
+
+.cards .supporting-text {
+    color: #fff;
+    font-size: 14px/20px;
+    line-height: 1.5;
+}
+
+@media (max-width: 640px) {
+    .cards {
+        width: calc(100% - 32px);
+        gap: 18px;
+    }
+
+    .cards>div {
+        flex-direction: column;
+    }
+
+    .cards>div>img:first-child {
+        flex: 0 0 auto;
+        width: 100%;
+        min-height: 190px;
+        max-height: 220px;
+    }
+
+    .cards>div>div[class^="list-item"] {
+        padding: 20px;
+    }
+}
