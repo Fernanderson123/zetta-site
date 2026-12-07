@@ -1108,7 +1108,148 @@
     /* Ajustes para telas intermediárias */
 }
 
-/* CELULARES */
+/* ==========
+   RESPONSIVO MOBILE
+============= */
+
 @media (max-width: 600px) {
-    /* Ajustes para celulares */
+
+    .breadcrumb {
+        padding: 8px 0 16px;
+        font-size: 13px;
+    }
+
+    .sobre-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-hero-imagem {
+        min-height: 220px;
+    }
+
+    .sobre-hero-conteudo {
+        padding: 40px 24px;
+    }
+
+    .sobre-hero-conteudo h1 {
+        font-size: 38px;
+        line-height: 1.1;
+        margin-bottom: 24px;
+    }
+
+    .sobre-hero-eyebrow {
+        font-size: 18px;
+    }
+
+    .sobre-hero-lista {
+        font-size: 15px;
+    }
+
+    .sobre-manifesto {
+        padding: 40px 20px;
+    }
+
+    .sobre-manifesto p {
+        font-size: 19px;
+        line-height: 1.4;
+    }
+
+    .historia {
+        padding: 48px 20px;
+    }
+
+    .historia h2,
+    .eco-sobre h2 {
+        font-size: 30px;
+        line-height: 1.2;
+    }
+
+    .historia-destaque {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .historia-foto {
+        min-height: 200px;
+    }
+
+    .porque-zetta,
+    .pilares {
+        margin-top: 40px;
+    }
+
+    .pilares-intro {
+        margin-bottom: 32px;
+    }
+
+    .pilares-lista {
+        gap: 32px;
+    }
+
+    .pilar-item,
+    .pilar-item:nth-child(even) {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .pilar-badge {
+        width: 140px;
+        height: 140px;
+    }
+
+    .eco-sobre {
+        padding: 48px 20px;
+    }
+
+    .eco-sobre-intro {
+        margin: 24px auto 32px;
+    }
+
+    .eco-sobre-diagrama {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .eco-bloco {
+        padding: 16px;
+    }
+
+    .visao-missao {
+        grid-template-columns: 1fr;
+    }
+
+    .bloco-visao,
+    .bloco-missao {
+        padding: 40px 24px;
+        border-radius: 0;
+    }
+
+    .bloco-visao h3,
+    .bloco-missao h3 {
+        font-size: 36px;
+        line-height: 1.2;
+        margin-bottom: 20px;
+    }
+
+    .bloco-visao-corpo,
+    .bloco-missao-corpo {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .bloco-visao p,
+    .bloco-missao p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .material-symbols-outlined.icone-asterisco {
+        font-size: 32px;
+    }
+
+    .visao-missao-marca {
+        padding: 40px 20px;
+    }
 }
