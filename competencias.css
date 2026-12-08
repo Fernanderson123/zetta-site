@@ -17,8 +17,8 @@
 .a-agencia-zetta-container {
     width: min(100% - 2 * var(--margem-pagina), var(--container-max));
     margin-inline: auto;
-    padding: 40px var(--pad-x);
-    text-align: center;
+    padding: 40px 0;
+    text-align: auto;
     font: 600 24px/28px 'Raleway', sans-serif;
 }
 
