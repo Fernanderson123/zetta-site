@@ -272,6 +272,35 @@ md-text-button svg[slot="icon"] {
     fill: var(--branco);
 }
 
+/* Cabeçalho com fundo azul marinho e onda invertida */
+.header-interno-azul-marinho {
+    background-color: var(--azul-marinho);
+    color: var(--branco);
+}
+
+.header-interno-azul-marinho .navbar-logo {
+    filter: brightness(0) invert(1);
+}
+
+.header-interno-azul-marinho .navbar-menu a:hover {
+    color: var(--laranja);
+}
+
+.header-interno-azul-marinho .submenu {
+    color: var(--azul-marinho);
+}
+
+.onda-header-interno-azul-marinho {
+    display: block;
+    width: 100%;
+    height: clamp(28px, 4.5vw, 64px);
+    margin-bottom: -1px;
+}
+
+.onda-header-interno-azul-marinho path {
+    fill: #CCD1DD;
+}
+
 /* Submenu "Quem Somos" */
 .tem-submenu {
     position: relative;
