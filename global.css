@@ -393,6 +393,16 @@ md-text-button svg[slot="icon"] {
     gap: 4px;
 }
 
+.link-com-icone svg {
+    transition: transform 250ms ease;
+}
+
+/* Gira a seta verticalmente ao abrir o submenu */
+.tem-submenu:hover .link-com-icone svg,
+.tem-submenu:focus-within .link-com-icone svg {
+    transform: rotate(180deg);
+}
+
 /* ==========
     RODAPÉ
 ============= */
