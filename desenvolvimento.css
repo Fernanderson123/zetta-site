@@ -206,7 +206,8 @@
 
 .problema-item {
     display: grid;
-    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-columns: 64px minmax(0, 1fr);
+    align-items: start;
     gap: 16px;
     margin-bottom: 24px;
 }
@@ -216,7 +217,12 @@
 }
 
 .problema-icone {
-    font-size: 36px;
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 56px;
+    line-height: 1;
+    display: inline-block;
     color: var(--preto);
 }
 
@@ -432,13 +438,13 @@
     }
 
     .problema-item {
-        grid-template-columns: 36px minmax(0, 1fr);
+        grid-template-columns: 40px minmax(0, 1fr);
         gap: 12px;
         margin-bottom: 28px;
     }
 
     .problema-icone {
-        font-size: 30px;
+        font-size: 56px;
     }
 
     .competencias-tecnicas-grid {

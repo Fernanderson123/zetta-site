@@ -40,6 +40,14 @@
     transition: transform 250ms ease;
 }
 
+svg[slot="icon"] {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    min-height: 18px;
+    flex-shrink: 0;
+}
+
 /* Gira a seta verticalmente ao abrir o submenu */
 .tem-submenu:hover .link-com-icone svg,
 .tem-submenu:focus-within .link-com-icone svg {
