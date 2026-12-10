@@ -118,7 +118,7 @@
 }
 
 .apresentacao-descricao p {
-    font: var(--type-body-medium);
+    font: var(--type-body-large);
     color: var(--preto);
     margin-bottom: 40px
 }
@@ -216,7 +216,7 @@
     margin-bottom: 0;
 }
 
-.problema-icone {
+.secao-problemas .problema-icone {
     font-family: 'Material Symbols Outlined';
     font-weight: normal;
     font-style: normal;
@@ -227,13 +227,13 @@
 }
 
 .problema-item h3 {
-    font: var(--type-title-medium);
+    font: var(--type-headline-small);
     color: var(--preto);
     margin-bottom: 12px;
 }
 
 .problema-item p {
-    font: var(--type-body-medium);
+    font: var(--type-body-large);
     color: var(--azul-marinho);
     line-height: 1.5;
 }
@@ -248,8 +248,8 @@
 }
 
 .funcoes-intro {
-    font: var(--type-body-medium);
-    margin-bottom: 36px;
+    font: var(--type-body-large);
+    margin-bottom: 160px;
 }
 
 .competencias-tecnicas {
@@ -258,16 +258,16 @@
 }
 
 .competencias-tecnicas h3 {
-    font: var(--type-title-medium);
+    font: var(--type-title-large);
     text-align: center;
-    color: var(--azul-marinho);
-    margin-bottom: 24px;
+    color: var(--preto);
+    margin-bottom: 80px;
 }
 
 .competencias-tecnicas-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px 80px;
+    gap: 40px 80px;
 }
 
 .competencias-tecnicas-grid li {
@@ -279,7 +279,7 @@
     border: 1px solid #E2E2E2;
     border-radius: 4px;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
-    font: var(--type-body-medium);
+    font: var(--type-body-large);
     color: var(--preto);
 }
 
@@ -442,9 +442,9 @@
         gap: 12px;
         margin-bottom: 28px;
     }
-
-    .problema-icone {
-        font-size: 56px;
+    
+    .secao-problemas .problema-icone {
+        font-size: 32px;
     }
 
     .competencias-tecnicas-grid {

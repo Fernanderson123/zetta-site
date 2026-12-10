@@ -11,7 +11,7 @@
     Uso: font: var(--type-xxx); letter-spacing: var(--track-xxx);
     Formato do font: peso tamanho/altura-de-linha família
 ============= */
-@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined');
+
 :root {
 
     /* Display: Poppins (Large) / Raleway (Medium, Small) */
