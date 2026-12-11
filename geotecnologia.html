@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geotecnologia | Agência UFLA de Inovação</title>
+
+    <link rel="icon" href="assets/global/logozetta.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="equipes.css">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&family=Roboto:wght@500&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+
+    <!-- MATERIAL DESIGN (Material Web Components) -->
+    <script type="importmap">
+        {
+            "imports": {
+                "@material/web/": "https://esm.run/@material/web/"
+            }
+        }
+    </script>
+    <!-- MATERIAL WEB -->
+
+    <script type="module">
+        import '@material/web/all.js';
+    </script>
+</head>
+
+<body class="pagina-geotecnologia">
+    <header id="inicio" class="header-interno-azul-marinho">
+        <nav class="navbar">
+            <a href="index.html" aria-label="Zetta - início">
+                <img src="assets/global/logozetta.svg" alt="Zetta" class="navbar-logo">
+            </a>
+
+            <ul class="navbar-menu">
+                <li class="tem-submenu">
+                    <a href="sobre.html" class="link-com-icone">
+                        Quem Somos
+                        <svg viewBox="0 -960 960 960" width="20" height="20" fill="currentColor" aria-hidden="true">
+                            <path d="M480-345 240-585l56-56 184 184 184-184 56 56-240 240Z" />
+                        </svg>
+                    </a>
+                    <ul class="submenu">
+                        <li><a href="sobre.html">Sobre nós</a></li>
+                        <li><a href="index.html#competencias">Governança &amp; Gestão</a></li>
+                    </ul>
+                </li>
+                <li><a href="competencias.html">Competências</a></li>
+                <li><a href="">Zetta Lab</a></li>
+                <li><a href="">Fomento/EMBRAPII</a></li>
+            </ul>
+
+            <md-filled-button href="#contato" class="btn-laranja">
+                Entre em contato
+            </md-filled-button>
+        </nav>
+
+        <!-- Onda branca invertida na base do cabeçalho azul -->
+        <svg class="onda-header-interno-azul-marinho" viewBox="0 0 1440 80" preserveAspectRatio="none"
+            aria-hidden="true">
+            <path d="M0 30 C 320 85, 580 5, 920 25 C 1180 40, 1340 70, 1440 45 L1440 80 L0 80 Z" />
+        </svg>
+    </header>
+
+
+    <main>
+
+        <!-- ==================== APRESENTAÇÃO ==================== -->
+        <section class="secao-apresentacao-geo">
+
+            <nav class="breadcrumb" aria-label="Localização na página">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="competencias.html">Competências</a>
+                <span>/</span>
+                <span aria-current="page">Geotecnologia</span>
+            </nav>
+
+            <div class="apresentacao-container">
+
+                <div class="equipes">
+                    <h1>Geotecnologia</h1>
+                </div>
+
+                <div class="equipes-sub">
+                    <h2>Soluções territoriais inteligentes para conectar dados e decisões espaciais</h2>
+                </div>
+
+                <div class="apresentacao-descricao">
+                    <p>
+                        Realizamos geoprocessamento avançado, sensoriamento remoto por satélites e drones, análise de
+                        dados geoespaciais e modelagem computacional para zoneamento e monitoramento de grandes
+                        extensões de terra.
+                    </p>
+
+                    <md-outlined-button class="btn-outlined" href="" trailing-icon>
+                        Converse com a Zetta sobre seu projeto
+
+                        <svg slot="icon" viewBox="0 -960 960 960" aria-hidden="true">
+                            <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z" />
+                        </svg>
+                    </md-outlined-button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== PROBLEMAS ==================== -->
+        <section class="secao-problemas" id="problemas">
+
+            <div class="container-desenvolvimento">
+
+                <div class="problemas-cabecalho">
+                    <h2>Que problemas ajudamos a resolver</h2>
+
+                    <div class="problemas-ilustracao" aria-hidden="true">
+                        <img src="assets/pages/geotecnologia/image-1.svg" alt="">
+                    </div>
+                </div>
+
+                <div class="problemas-lista">
+
+                    <article class="problema-item">
+
+                        <span class="material-symbols-outlined problema-icone">monitor_heart</span>
+                        <div>
+                            <h3>Processos de análise espacial lentos</h3>
+
+                            <p>
+                                O processamento manual de dados espaciais complexos consome muito tempo. Trazemos
+                                velocidade e eficiência através de análises automatizadas e fluxos de processamento
+                                otimizados.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="problema-item">
+
+                        <span class="material-symbols-outlined problema-icone" aria-hidden="true">map
+                        </span>
+
+                        <div>
+                            <h3>Falta de monitoramento em tempo real</h3>
+
+                            <p>
+                                Muitas organizações não conseguem acompanhar mudanças no terreno. Implementamos soluções
+                                de monitoramento em tempo real, utilizando dados recolhidos por satélites e sensores.
+                            </p>
+                        </div>
+
+                    </article>
+
+
+                    <article class="problema-item">
+
+                        <span class="material-symbols-outlined problema-icone" aria-hidden="true">analytics
+                        </span>
+
+                        <div>
+                            <h3>Análises que dependem de trabalho manual</h3>
+
+                            <p>
+                                Cruzar informações e produzir relatórios pode exigir meses de
+                                trabalho. Criamos funcionalidades para automatizar essas
+                                atividades, tornando os resultados mais acessíveis às pessoas
+                                que precisam investigar, planejar e tomar decisões.
+                            </p>
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== FUNÇÕES E COMPETÊNCIAS ==================== -->
+        <section class="secao-funcoes" id="funcoes">
+
+            <div class="container-desenvolvimento">
+
+                <h2>Funções</h2>
+
+                <p class="funcoes-intro">
+                    Analisa, diagnostica e projeta soluções que envolvem sensoriamento remoto, GIS (Sistemas de
+                    Informação Geográfica), geoprocessamento, análise espacial e cartografia digital.
+                </p>
+
+                <div class="competencias-tecnicas">
+
+                    <h3>Competências técnicas</h3>
+
+                    <ul class="competencias-tecnicas-grid">
+
+                        <li>Arquitetura de software</li>
+
+                        <li>Integração com dados geoespaciais</li>
+
+                        <li>Linguagens e frameworks</li>
+
+                        <li>Testes e garantia de qualidade</li>
+
+                        <li>Estruturas de dados e algoritmos</li>
+
+                        <li>Segurança da informação e metadados</li>
+
+                        <li>Bancos de dados</li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== INTEGRAÇÃO NA ZETTA ==================== -->
+        <section class="secao-contexto">
+
+            <div class="container-desenvolvimento">
+
+                <h2>Como essas competências se encontram na Zetta</h2>
+
+                <div class="contexto-texto">
+
+                    <p>
+                        O desenvolvimento de uma plataforma pode exigir tanto conhecimento
+                        de software quanto compreensão dos dados e das análises que ela
+                        precisa oferecer.
+                    </p>
+
+                    <p>
+                        Na Zetta, a equipe de Desenvolvimento trabalha com outras
+                        especialidades para construir essas soluções. Ciência de Dados
+                        estrutura e qualifica bases, automatiza fluxos de processamento
+                        e participa da construção de painéis em plataformas personalizadas.
+                        Geotecnologia contribui com a integração e a análise de informações
+                        territoriais utilizadas pelos sistemas.
+                    </p>
+
+                    <p>
+                        O corpo acadêmico da UFLA também participa da coordenação dos
+                        projetos, com colaboração de pesquisadores e talentos em formação.
+                        Essa participação aproxima o desenvolvimento dos conhecimentos
+                        específicos exigidos por cada problema.
+                    </p>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== PROJETOS ==================== -->
+        <section class="secao-projetos" id="projetos">
+
+            <div class="container-desenvolvimento">
+
+                <h2>Projetos que mostram essa atuação</h2>
+
+                <div class="projetos-grid">
+
+                    <!-- Projeto GEORADAR -->
+                    <article class="projeto-card">
+
+                        <div class="projeto-card-imagem" aria-hidden="true"></div>
+
+                        <div class="projeto-card-conteudo">
+
+                            <h3>GEORADAR</h3>
+
+                            <span class="projeto-instituicao">
+                                Ministério Público Federal
+                            </span>
+
+                            <p>
+                                Uma plataforma que centraliza mais de 300 bases de dados
+                                georreferenciados de órgãos públicos, com mapas interativos,
+                                cruzamentos de informações e emissão automática de relatórios.
+                            </p>
+
+                        </div>
+                    </article>
+
+
+                    <!-- Projeto P3M -->
+                    <article class="projeto-card">
+
+                        <div class="projeto-card-imagem" aria-hidden="true"></div>
+
+                        <div class="projeto-card-conteudo">
+
+                            <h3>P3M</h3>
+
+                            <span class="projeto-instituicao">
+                                Plataforma de Suporte à Pesquisa e Produção Mineral — CPRM
+                            </span>
+
+                            <p>
+                                Um sistema de informação geográfica acessível pela web,
+                                reunindo informações georreferenciadas, painéis informativos,
+                                mapas e ferramentas de análise geográfica.
+                            </p>
+
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- ==================== CHAMADA FINAL ==================== -->
+        <section class="secao-cta">
+
+            <div class="container-desenvolvimento">
+
+                <h2>Seu desafio envolve desenvolver ou evoluir um sistema?</h2>
+
+                <p>
+                    Conte o que sua organização precisa fazer, quais sistemas já utiliza
+                    e onde estão as principais dificuldades.
+                </p>
+
+                <md-outlined-button class="btn-outlined" href="#contato" trailing-icon>
+
+                    Converse com a Zetta sobre seu projeto
+
+                    <svg slot="icon" viewBox="0 -960 960 960" aria-hidden="true">
+                        <path d="M647-440H160v-80h487L423-744l57-56 320 320-320 320-57-56 224-224Z" />
+                    </svg>
+
+                </md-outlined-button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Onda azul-marinho que abre o rodapé -->
+    <svg class="onda-rodape" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 60 C 300 0, 700 110, 1000 60 C 1200 30, 1340 20, 1440 50 L1440 120 L0 120 Z" />
+    </svg>
+
+    <!-- ==================== RODAPÉ ==================== -->
+    <footer id="contato">
+
+        <div class="footer-content">
+
+            <div class="footer-links">
+                <h3>Navegação</h3>
+                <a href="index.html">Home</a>
+                <a href="sobre.html">Sobre nós</a>
+                <a href="competencias.html">Competências</a>
+                <a href="#">Zetta Lab</a>
+                <a href="#">EMBRAPII</a>
+            </div>
+
+            <div class="footer-links">
+                <h3>Equipes</h3>
+                <a href="desenvolvimento.html">Desenvolvimento de software</a>
+                <a href="competencias.html">Ciência de dados</a>
+                <a href="competencias.html">Geotecnologia</a>
+                <a href="competencias.html">Comunicação e marketing</a>
+            </div>
+
+            <div class="footer-social">
+                <h3>Nos siga nas redes</h3>
+
+                <div class="redes">
+                    <a href="#" aria-label="X">
+                        <img src="assets/global/redes/rede-1X.svg" alt="X">
+                    </a>
+                    <a href="#" aria-label="Facebook">
+                        <img src="assets/global/redes/rede-2face.svg" alt="Facebook">
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <img src="assets/global/redes/rede-3insta.svg" alt="Instagram">
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <img src="assets/global/redes/rede-4linkedin.svg" alt="LinkedIn">
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <img src="assets/global/redes/rede-5yt.svg" alt="YouTube">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="footer-marcas">
+
+                <img src="assets/global/logozetta.svg" alt="Zetta" class="footer-logo-zetta"
+                    style="filter: brightness(0) invert(1);">
+
+                <div class="footer-logo-ufla">
+                    <img src="assets/global/LogoUFLA.svg" alt="UFLA">
+                </div>
+
+            </div>
+
+            <div class="footer-legal">
+                <p>
+                    Agência UFLA de Inovação, Geotecnologia e Sistemas Inteligentes – Zetta.<br>
+                    CEP 37200-900 • Lavras/MG
+                </p>
+
+                <p>
+                    © 2026 Zetta <span>|</span>
+                    <a href="#">Política de privacidade</a>
+                    <span>|</span>
+                    Direitos reservados
+                </p>
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
+
+
+</body>
+
+</html>
